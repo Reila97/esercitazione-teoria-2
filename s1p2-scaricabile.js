@@ -24,19 +24,19 @@ Null: rappresenta una variabile dichiarata e poi intenzionalmente svuotata.
 BigInt: rappresenta numeri interi molto grandi, oltre il limite dei numeri normali.
 Symbol.
 -strutturati: rappresentano collezioni di dati e includono:
-Array: sono liste  di valori, si scrivono tra parentesi quadre e mettendo dentro apici i singoli valori.
+Array: sono liste  di valori ordinati da 0 in poi, si scrivono tra parentesi quadre e mettendo dentro apici i singoli valori (puo contenere tutti i datatype).
 es: let ingredienti = [
   'farina',
   'uova',
   'burro'
 ]
-Oggetti: sono collezioni di coppie chiave-valore, racchiusi tra parentesi graffe.
+Oggetti: sono coppie chiave-valore, racchiusi tra parentesi graffe.
 es: let myData = {
 nome : 'martina',
 cognome :  'aridelli',
 eta : 28
 }
-dove "nome", "cognome" ed "eta" sono le chiavi, mentre 'martina', 'aridelli' e 28 sono i rispettivi valori.
+dove "nome", "cognome" ed "eta" sono le chiavi (che devono essere necessariamente stringhe), mentre 'martina', 'aridelli' e 28 sono i rispettivi valori (che possono essere qualunque tipo di datatype).
 Funzioni: sono blocchi di codici che possono essere rieseguiti quando vengono richiamati
 */
 
@@ -67,10 +67,10 @@ Sono utilizzati per rappresentare delle entita piu complesse combinandone i dati
 */
 
 
-let num = 12
-let num1 = 20 
+let num = 12;
+let num1 = 20;
 
-let somma = num + num1
+let somma = num + num1;
 console.log(somma); // 32
 
 oppure: 
@@ -87,7 +87,7 @@ console.log(12 + 20); //32
 */
 
  
-let x = 12
+let x = 12;
 
 
 
@@ -97,9 +97,8 @@ let x = 12
  Crea una variable chiamata "name" e assegna ad essa il tuo nome, sotto forma di stringa.
 */
 
-/* 
-let name = 'Martina' 
-*/
+
+let name = 'Martina';
 
 
 
@@ -110,16 +109,29 @@ let name = 'Martina'
 */
 
  
-let num2 = 4
-let risultato = num2 - x // -8
-console.log (risultato)
-
+let num2 = 4;
+let risultato = num2 - x; // -8
+console.log(risultato);
 
 
 
 
 
 /* ESERCIZIO 7
+ Crea un oggetto che ti rappresenti.
+*/
+
+let martina =  {
+  nome: 'Martina',
+  cognome: 'Aridelli',
+  hobby: 'equitazione'
+}
+
+
+
+
+
+/* ESERCIZIO 8
  Crea due variabili: "name1" e "name2". Assegna a name1 la stringa "john", e assegna a name2 la stringa "John" (con la J maiuscola!).
  Verifica che name1 sia diversa da name2 (suggerimento: è la stessa cosa di verificare che la loro uguaglianza sia falsa).
  Infine, verifica che la loro uguaglianza diventi true se entrambe vengono trasformate in lowercase (senza cambiare il valore di name2!).
@@ -133,4 +145,4 @@ console.log(name1 != name2); // true
 /* oppure */
 console.log(name1 == name2); // false
 
-console.log(name1.toLowerCase == name2.toLowerCase); // true
+console.log(name1 == name2.toLowerCase()); // true
